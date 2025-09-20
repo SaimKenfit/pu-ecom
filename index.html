@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punjab University & Hailey College of Commerce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+            color: #333;
+        }
+        .bg-pu {
+            background-color: #556c8a; /* A shade of blue-gray often associated with PU */
+        }
+        .text-hcc {
+            color: #b08d57; /* A golden color for Hailey College of Commerce */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-pu text-white shadow-lg">
+        <nav class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <img src="https://placehold.co/60x60/ffffff/556c8a?text=PU" alt="PU Logo" class="rounded-full border-2 border-white">
+                <h1 class="text-3xl font-bold tracking-tight">Punjab University</h1>
+            </div>
+            <div class="mt-4 md:mt-0 flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-8 text-lg font-medium">
+                <a href="#about" class="hover:text-gray-300 transition-colors duration-300">About</a>
+                <a href="#hcc" class="hover:text-gray-300 transition-colors duration-300">Hailey College of Commerce</a>
+                <a href="#projects" class="hover:text-gray-300 transition-colors duration-300">My Git Projects</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+
+        <!-- Hero Section -->
+        <section id="hero" class="bg-white rounded-3xl shadow-xl p-8 md:p-16 mb-12 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-pu leading-tight">
+                Welcome to the Hub for Excellence
+            </h2>
+            <p class="mt-4 text-xl text-gray-600 max-w-2xl mx-auto">
+                Celebrating the legacy of Punjab University, Lahore, and its prestigious Hailey College of Commerce.
+            </p>
+            <div class="flex justify-center mt-8">
+                <img src="https://placehold.co/400x250/556c8a/ffffff?text=University+View" alt="Punjab University Campus" class="rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105"> 
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="bg-white rounded-3xl shadow-xl p-8 md:p-12 mb-12">
+            <h3 class="text-3xl font-bold text-pu mb-6 text-center">About Punjab University</h3>
+            <p class="text-lg text-gray-700 leading-relaxed">
+                Founded in 1882, Punjab University, Lahore is one of the oldest and most prestigious universities in Pakistan. With a rich history and a commitment to academic excellence, it has been a beacon of learning, producing countless leaders, scholars, and innovators across various fields. The university is known for its sprawling campus, diverse faculties, and a vibrant student life.
+            </p>
+        </section>
+
+        <!-- Hailey College of Commerce Section -->
+        <section id="hcc" class="bg-white rounded-3xl shadow-xl p-8 md:p-12 mb-12">
+            <h3 class="text-3xl font-bold text-hcc mb-6 text-center">Hailey College of Commerce</h3>
+            <div class="flex flex-col md:flex-row items-center md:space-x-8">
+                <img src="https://placehold.co/300x200/b08d57/ffffff?text=HCC+Building" alt="Hailey College of Commerce Building" class="rounded-2xl shadow-lg mb-6 md:mb-0 transition-transform duration-300 hover:scale-105"> 
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Established in 1927, Hailey College of Commerce (HCC) is a constituent college of the University of the Punjab. It is renowned as the oldest institution of business education in Pakistan and is a premier hub for commerce, accounting, and business studies. Located within the heart of the university, it provides students with a dynamic and rigorous academic environment.
+                </p>
+            </div>
+        </section>
+
+        <!-- Git Projects Section -->
+        <section id="projects" class="bg-white rounded-3xl shadow-xl p-8 md:p-12">
+            <h3 class="text-3xl font-bold text-pu mb-6 text-center">My Git Projects</h3>
+            <p class="text-lg text-gray-700 text-center mb-8">
+                Below are some of the projects I've worked on, hosted on GitHub.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Project 1: pu-ecom -->
+                <a href="https://github.com/SaimKenfit/pu-ecom" target="_blank" class="block">
+                    <div class="bg-gray-100 rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h4 class="text-2xl font-semibold text-gray-800 mb-2">PU E-commerce Site</h4>
+                        <p class="text-gray-600">
+                            A prototype e-commerce application for university-related merchandise.
+                        </p>
+                        <p class="mt-4 text-sm text-pu font-medium">
+                            <span class="mr-2">🔗</span> https://github.com/SaimKenfit/pu-ecom
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Project 2: Placeholder for another project -->
+                <a href="https://github.com/SaimKenfit/another-project" target="_blank" class="block">
+                    <div class="bg-gray-100 rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h4 class="text-2xl font-semibold text-gray-800 mb-2">My Second Project</h4>
+                        <p class="text-gray-600">
+                            A cool project to showcase my skills in web development.
+                        </p>
+                        <p class="mt-4 text-sm text-pu font-medium">
+                            <span class="mr-2">🔗</span> https://github.com/SaimKenfit/another-project
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Project 3: Placeholder for a third project -->
+                <a href="https://github.com/SaimKenfit/my-third-project" target="_blank" class="block">
+                    <div class="bg-gray-100 rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h4 class="text-2xl font-semibold text-gray-800 mb-2">My Third Project</h4>
+                        <p class="text-gray-600">
+                            A personal project demonstrating new technologies.
+                        </p>
+                        <p class="mt-4 text-sm text-pu font-medium">
+                            <span class="mr-2">🔗</span> https://github.com/SaimKenfit/my-third-project
+                        </p>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-pu text-white text-center py-6 mt-12">
+        <p class="text-sm">&copy; 2025 SaimKenfit. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
